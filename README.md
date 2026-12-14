@@ -43,7 +43,7 @@ Inheritance is used when Book and Magazine get their common attributes and metho
 
 For encapsulation, I made the fields private and added validation to setters like setTitle() and setYear() to prevent invalid values.
 
-Polymorphism happens when I click a row in the table and the program calls getDetails(), Java automatically uses the correct version depending on whether it's a Book or Magazine.
+Polymorphism is when I click a row, getDetails() runs and Java picks the right version for that object. Book and Magazine both have one, but the app only creates Books so far, so that's the one you see.
 
 For the last one, I used an interface called Borrowable which contains borrow(), returnItem(), and isBorrowed(), LibraryItem implements it so both Book and Magazine can use the same methods.
 
