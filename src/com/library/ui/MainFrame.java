@@ -49,6 +49,10 @@ public class MainFrame extends JFrame {
 
     public MainFrame() {
         setTitle("Personal Library Manager");
+        ImageIcon iconImage = loadImage("icon.png", 64, 64);
+        if (iconImage != null) {
+            setIconImage(iconImage.getImage());
+        }
         setSize(1180, 740);
         setLocationRelativeTo(null);
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
